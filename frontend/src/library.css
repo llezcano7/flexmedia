@@ -1,0 +1,73 @@
+:root {
+    --primary-color: #d40700;
+    --secondary-color: #1f1e1e;
+    --third-color: #FFFFFF;
+}
+
+.container{
+  padding-inline: 6rem;
+}
+
+.block-start {
+  padding-block-start: 8rem;
+}
+
+/*COMPONENTS*/
+
+.icon {
+  color: var(--third-color);
+  font-size: 3rem;
+  text-align: center;
+}
+
+button {
+  background: var(--third-color);
+  border: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  width: 190px;
+  height: 60px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+  margin-block-start: 2.5rem;
+}
+
+button span {
+  display: inline-block;
+  transform: skew(21deg);
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: var(--primary-color);
+  opacity: 0;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+button:hover {
+  color: var(--third-color);
+}
+
+button:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+.flex {
+display: flex;
+align-items: center;
+justify-content: center;
+}

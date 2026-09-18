@@ -1,0 +1,50 @@
+.words-carrousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background-color: var(--primary-color);
+  padding-block: 4rem;
+}
+
+.words-carrousel::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to bottom, #1c1c1c, transparent);  
+}
+.words-carrousel::after {
+  content: "";
+  position: absolute;
+  bottom: 0; 
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to top, #1c1c1c, transparent);
+  z-index: 1;
+}
+
+.track {
+  display: inline-flex;
+  gap: 2rem;
+  white-space: nowrap;
+  animation: scroll 15s linear infinite;
+}
+
+.track h2 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: var(--third-color);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50%));
+  }
+}

@@ -1,0 +1,12 @@
+.footer-container {
+    color: var(--third-color);
+    text-align: center;
+    padding-block: 2rem;
+}
+
+.footer-container h4 {
+    color: var(--third-color);
+    font-size: 1rem;
+    font-style: italic;
+    font-weight: lighter;
+}

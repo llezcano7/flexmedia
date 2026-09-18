@@ -1,0 +1,49 @@
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    padding-block: .5rem;
+    background-color: var(--primary-color);
+}
+
+.top-header p {
+    color: var(--third-color);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.email-icon,
+.phone-icon {
+    margin-right: 0.3rem;
+    vertical-align: middle;
+    font-size: .8rem;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: #333 solid 1px;
+}
+
+.navigator {
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    padding-block: 2rem;
+    gap: 1.5rem;
+}
+
+.navigator a {
+    color: #ffff;
+}
+
+.navigator a:hover {
+    border-bottom: var(--primary-color) solid 2px;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
